@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaxsiy Portfolio | Dasturchi</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts va Font Awesome ikonkalari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigatsiya -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="logo">Portfolio<span>.dev</span></a>
+            
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">Men haqimda</a></li>
+                    <li><a href="#skills" class="nav-link">Ko'nikmalar</a></li>
+                    <li><a href="#projects" class="nav-link">Loyihalar</a></li>
+                    <li><a href="#contact" class="nav-link">Aloqa</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Mavzuni o'zgartirish">
+                    <i class="fa-solid me-moon" id="theme-icon"></i>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Bo'limi -->
+        <section class="hero container">
+            <div class="hero-content">
+                <span class="badge">Salom, men dasturchiman 👋</span>
+                <h1 class="hero-title">Zamonaviy va mukammal <span>Veb-saytlar</span> yarataman</h1>
+                <p class="hero-description">Frontend va Full-Stack yo'nalishida tajribali dasturchiman. G'oyalaringizni tezkor va chiroyli raqamli mahsulotga aylantirishga yordam beraman.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">Loyihalarni ko'rish</a>
+                    <a href="#contact" class="btn btn-outline">Bog'lanish</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ko'nikmalar Bo'limi (CSS Grid) -->
+        <section class="skills container" id="skills">
+            <h2 class="section-title">Texnologiyalar va Ko'nikmalar</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fa-brands fa-html5 skill-icon"></i>
+                    <h3>HTML5 & CSS3</h3>
+                    <p>Semantik va moslashuvchan (Responsive) interfeyslar yaratish.</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-js skill-icon"></i>
+                    <h3>JavaScript</h3>
+                    <p>ES6+, DOM bilan ishlash, Interaktiv elementlar va API integratsiya.</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-react skill-icon"></i>
+                    <h3>React.js</h3>
+                    <p>Zamonaviy SPA ilovalari va qayta ishlatiluvchi komponentlar.</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-git-alt skill-icon"></i>
+                    <h3>Git & GitHub</h3>
+                    <p>Loyiha versiyalarini boshqarish va jamoaviy ishlash.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Loyihalar Bo'limi (Filtrlash va Modal oyna bilan) -->
+        <section class="projects container" id="projects">
+            <h2 class="section-title">Saralangan Loyihalar</h2>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Barchasi</button>
+                <button class="filter-btn" data-filter="web">Veb-saytlar</button>
+                <button class="filter-btn" data-filter="app">Ilovalar</button>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card" data-category="web">
+                    <div class="project-img">
+                        <img src="https://picsum.photos/400/250?random=1" alt="Internet Do'kon">
+                    </div>
+                    <div class="project-info">
+                        <h3>Online Do'kon Platformasi</h3>
+                        <p>Katalog, savatcha va to'lov tizimiga ega e-commerce loyiha.</p>
+                        <button class="btn-sm open-modal" data-title="Online Do'kon" data-desc="Ushbu loyiha React va Node.js orqali yaratilgan. To'liq responsive va qulay to'lov tizimiga ega.">Batafsil</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="app">
+                    <div class="project-img">
+                        <img src="https://picsum.photos/400/250?random=2" alt="Vazifalar Menejeri">
+                    </div>
+                    <div class="project-info">
+                        <h3>Task Manager App</h3>
+                        <p>Kunlik rejalarni boshqaruvchi va bildirishnomali dastur.</p>
+                        <button class="btn-sm open-modal" data-title="Task Manager" data-desc="Lokal xotira (localStorage) bilan ishlaydigan interaktiv vazifalar menejeri.">Batafsil</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="web">
+                    <div class="project-img">
+                        <img src="https://picsum.photos/400/250?random=3" alt="Landing Page">
+                    </div>
+                    <div class="project-info">
+                        <h3>Startup Landing Page</h3>
+                        <p>Biznes va startaplar uchun zamonaviy reklama sahifasi.</p>
+                        <button class="btn-sm open-modal" data-title="Startup Landing Page" data-desc="Yuqori tezlikda ishlovchi va SEO talablariga to'liq javob beruvchi landing page.">Batafsil</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Aloqa Bo'limi -->
+        <section class="contact container" id="contact">
+            <h2 class="section-title">Bog'lanish</h2>
+            <form class="contact-form" id="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Ismingiz" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Email manzilingiz" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="5" placeholder="Xabaringiz..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Xabarni yuborish</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Modal Oyna -->
+    <div class="modal" id="project-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3 id="modal-title">Loyiha nomi</h3>
+            <p id="modal-desc">Loyiha haqida batafsil ma'lumot...</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Portfolio.dev. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
